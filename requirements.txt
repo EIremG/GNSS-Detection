@@ -1,2 +1,2 @@
-﻿numpy
-pandas
+﻿# Current preprocessing script uses Python standard library only.
+# Machine learning dependencies will be added in the baseline stage.
