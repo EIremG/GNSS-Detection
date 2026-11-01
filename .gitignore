@@ -1,0 +1,19 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Ham veri ve üretilen çıktılar
+*.zip
+*.json
+processed_output/
+data/raw/
+data/processed/
+*.csv
+
+# Geçici dosyalar
+*.log
+.DS_Store
+Thumbs.db
