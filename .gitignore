@@ -5,13 +5,12 @@ __pycache__/
 venv/
 .env
 
-# Ham veri ve üretilen çıktılar
+# Ham veri
 *.zip
 *.json
 processed_output/
 data/raw/
 data/processed/
-*.csv
 
 # Geçici dosyalar
 *.log

@@ -1,0 +1,5 @@
+﻿ozellik,ortusme_orani,temiz_medyan,saldiri_medyan
+NAV_PVT_tAcc,0.5235,27.0,1006.0
+NAV_CLOCK_fAcc,0.4207,549.0,614.0
+NAV_CLOCK_clkB,0.202,609514.0,332516.0
+NAV_DOP_nDOP,0.3965,0.38,0.42
