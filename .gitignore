@@ -5,14 +5,33 @@ __pycache__/
 venv/
 .env
 
-# Ham veri
+# Ham ve işlenmiş veri
 *.zip
-*.json
-processed_output/
+*.csv
+*.npz
+*.parquet
 data/raw/
 data/processed/
+01_Data/
 
-# Geçici dosyalar
+# Model ağırlıkları
+*.pth
+*.pt
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# Deney çıktıları
+results/
+05_Results/
+checkpoints/
+logs/
 *.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# İşletim sistemi
 .DS_Store
 Thumbs.db
