@@ -1,0 +1,254 @@
+NAV DOSYA SAYISI: 18
+====================================================================================================
+
+DOSYA: data\raw\zenodo_v3\Jamming\dynamic\High Power (_10W)\Bands_E1_E5_E5a_E5b_E6_L1_L2_L3_L5\1.10.4\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc  hMSL  headAcc   headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc  velD   velE   velN  year
+       NaN  NAV-PVT 223073600        NaN 2024-09-10 13:57:53.600000   10        3    NaN   0.003     NaN 0.201 8.152     0.18 261.93708      0.0  42.549    13 0.000007 0.000002     0.0     0.0   57      9     30 0.0102 0.090  NaN   NaN 0.022 0.329 0.007 -0.002 -0.002  2024
+       NaN  NAV-PVT 223074600        NaN 2024-09-10 13:57:54.600000   10        3    NaN   0.009     NaN 0.201 8.155     0.18 261.93708      0.0  42.552    13 0.000007 0.000002     0.0     0.0   57      9     30 0.0102 0.095  NaN   NaN 0.022 0.329 0.013 -0.001 -0.009  2024
+       NaN  NAV-PVT 223075600        NaN 2024-09-10 13:57:55.600000   10        3    NaN   0.006     NaN 0.201 8.148     0.18 261.93708      0.0  42.545    13 0.000007 0.000002     0.0     0.0   57      9     30 0.0102 0.089  NaN   NaN 0.022 0.328 0.008 -0.005 -0.003  2024
+
+TOPLAM KAYIT: 2013
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Jamming\dynamic\High Power (_10W)\Bands_E1_E5_E5a_E5b_E6_L1_L2_L3_L5\1.10.6\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc   hMSL  headAcc   headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD  velE   velN  year
+       NaN  NAV-PVT 204866200        NaN 2024-09-10 08:54:26.200000   10        3    NaN   0.001     NaN  0.13 28.389     0.18 307.39862      0.0  62.719     8 0.000007 0.000002     0.0     0.0   54      9     32 0.0103 0.037  NaN   NaN 0.021 0.248 -0.003 0.000 -0.001  2024
+       NaN  NAV-PVT 204867200        NaN 2024-09-10 08:54:27.200000   10        3    NaN   0.004     NaN  0.13 28.379     0.18 307.39862      0.0  62.709     8 0.000007 0.000002     0.0     0.0   54      9     32 0.0103 0.054  NaN   NaN 0.021 0.248  0.011 0.003  0.002  2024
+       NaN  NAV-PVT 204868200        NaN 2024-09-10 08:54:28.200000   10        3    NaN   0.004     NaN  0.13 28.363     0.18 307.39862      0.0  62.693     8 0.000007 0.000002     0.0     0.0   54      9     32 0.0103 0.065  NaN   NaN 0.021 0.248  0.014 0.000 -0.004  2024
+
+TOPLAM KAYIT: 2992
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Jamming\dynamic\High Power (_10W)\Bands_E1_E5_E5a_E5b_E6_L1_L2_L3_L5\1.11.7\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc   hMSL  headAcc   headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD   velE   velN  year
+       NaN  NAV-PVT 142636000        NaN 2024-09-09 15:37:16.000000    9        3    NaN   0.004     NaN 0.279 14.781     0.18 168.05118      0.0  49.355    15 0.000007 0.000002     0.0     0.0   36      9     32 0.0096 0.049  NaN   NaN 0.021 0.486  0.002 -0.004 -0.001  2024
+       NaN  NAV-PVT 142637000        NaN 2024-09-09 15:37:17.000000    9        3    NaN   0.004     NaN 0.278 14.775     0.18 168.05118      0.0  49.349    15 0.000007 0.000002     0.0     0.0   36      9     32 0.0096 0.042  NaN   NaN 0.021 0.486  0.004  0.003  0.003  2024
+       NaN  NAV-PVT 142638000        NaN 2024-09-09 15:37:18.000000    9        3    NaN   0.005     NaN 0.278 14.766     0.18 168.05118      0.0  49.339    15 0.000007 0.000002     0.0     0.0   37      9     32 0.0096 0.049  NaN   NaN 0.021 0.485 -0.008  0.004 -0.003  2024
+
+TOPLAM KAYIT: 1584
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Jamming\dynamic\High Power (_10W)\Bands_E1_E5_E5a_E5b_E6_L1_L2_L3_L5\custom 1\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc  hMSL  headAcc   headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD   velE   velN  year
+       NaN  NAV-PVT 225655600        NaN 2024-09-10 14:40:55.600000   10        3    NaN   0.006     NaN 0.151 7.460 0.180000 266.81632      0.0  41.857    14 0.000007 0.000002     0.0     0.0   40      9     32 0.0102 0.053  NaN   NaN 0.021  0.25 -0.004 -0.005  0.004  2024
+       NaN  NAV-PVT 225656600        NaN 2024-09-10 14:40:56.600000   10        3    NaN   0.006     NaN 0.151 7.458 0.176799 266.81632      0.0  41.855    14 0.000007 0.000002     0.0     0.0   40      9     32 0.0102 0.062  NaN   NaN 0.021  0.25  0.005 -0.004 -0.005  2024
+       NaN  NAV-PVT 225657600        NaN 2024-09-10 14:40:57.600000   10        3    NaN   0.011     NaN 0.151 7.455 0.180000 266.81632      0.0  41.852    14 0.000007 0.000002     0.0     0.0   40      9     32 0.0102 0.054  NaN   NaN 0.021  0.25  0.002  0.002 -0.011  2024
+
+TOPLAM KAYIT: 2128
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Jamming\dynamic\High Power (_10W)\Bands_E1_E5_E5a_E5b_E6_L1_L2_L3_L5\custom 2\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc   hMSL  headAcc   headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD  velE   velN  year
+       NaN  NAV-PVT 227851600        NaN 2024-09-10 15:17:31.600000   10        3    NaN   0.002     NaN 0.145 10.504     0.18 123.39658      0.0  45.077    15 0.000007 0.000002     0.0     0.0   17      9     32 0.0115 0.045  NaN   NaN 0.021 0.266  0.003 0.001  0.002  2024
+       NaN  NAV-PVT 227852600        NaN 2024-09-10 15:17:32.600000   10        3    NaN   0.003     NaN 0.145 10.505     0.18 123.39658      0.0  45.079    15 0.000007 0.000002     0.0     0.0   17      9     32 0.0115 0.061  NaN   NaN 0.021 0.266 -0.004 0.001  0.002  2024
+       NaN  NAV-PVT 227853600        NaN 2024-09-10 15:17:33.600000   10        3    NaN   0.003     NaN 0.145 10.505     0.18 123.39658      0.0  45.079    15 0.000007 0.000002     0.0     0.0   17      9     32 0.0115 0.061  NaN   NaN 0.021 0.265  0.004 0.001 -0.003  2024
+
+TOPLAM KAYIT: 1884
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Jamming\dynamic\High Power (_10W)\Bands_E1_E5_E5b_E6_L1_L2_L3_L5\1.11.8\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc  hMSL  headAcc   headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc  velD   velE   velN  year
+       NaN  NAV-PVT 140691200        NaN 2024-09-09 15:04:51.200000    9        3    NaN   0.007     NaN 0.182 9.199     0.18 317.77622      0.0  43.596    15 0.000007 0.000002     0.0     0.0    4      9     32 0.0104 0.056  NaN   NaN 0.021 0.335 0.004 -0.004 -0.006  2024
+       NaN  NAV-PVT 140692200        NaN 2024-09-09 15:04:52.200000    9        3    NaN   0.003     NaN 0.180 9.196     0.18 317.77622      0.0  43.592    15 0.000007 0.000002     0.0     0.0    4      9     32 0.0104 0.045  NaN   NaN 0.021 0.333 0.004 -0.001  0.003  2024
+       NaN  NAV-PVT 140693200        NaN 2024-09-09 15:04:53.200000    9        3    NaN   0.002     NaN 0.179 9.185     0.18 317.77622      0.0  43.582    15 0.000007 0.000002     0.0     0.0    4      9     32 0.0104 0.051  NaN   NaN 0.021 0.331 0.007  0.000  0.002  2024
+
+TOPLAM KAYIT: 1845
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Jamming+Spoofing\dynamic\Low Power (_100mW)\Bands_L1\2.6.2\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc   hMSL  headAcc  headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD   velE   velN  year
+       NaN  NAV-PVT 376922000        NaN 2024-09-12 08:42:02.000000   12        3    NaN   0.029     NaN 0.375 -1.003 0.077816 27.84554      0.0  33.394     8 0.000007 0.000002     0.0     0.0   41      9     32 0.0097 0.060  NaN   NaN 0.021 0.657 -0.026  0.029 -0.002  2024
+       NaN  NAV-PVT 376923000        NaN 2024-09-12 08:42:03.000000   12        3    NaN   0.006     NaN 0.346 -0.444 0.180000 27.84554      0.0  33.953     8 0.000007 0.000002     0.0     0.0   41      9     32 0.0097 0.066  NaN   NaN 0.021 0.610 -0.021 -0.005  0.004  2024
+       NaN  NAV-PVT 376924000        NaN 2024-09-12 08:42:04.000000   12        3    NaN   0.006     NaN 0.322  0.049 0.180000 27.84554      0.0  34.446     8 0.000007 0.000002     0.0     0.0   41      9     32 0.0097 0.068  NaN   NaN 0.021 0.570  0.023 -0.005 -0.003  2024
+
+TOPLAM KAYIT: 1655
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Jamming+Spoofing\dynamic\Low Power (_100mW)\Bands_L1\2.6.4\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc  hMSL  headAcc   headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD   velE   velN  year
+       NaN  NAV-PVT 380262000        NaN 2024-09-12 09:37:42.000000   12        3    NaN  11.819     NaN 0.186 9.812 0.000165 359.38340      0.0  44.197     9 0.000007 0.000002     0.0     0.0   37      9     32 0.0112 0.041  NaN   NaN 0.021 0.322 -0.138 -0.127 11.818  2024
+       NaN  NAV-PVT 380263000        NaN 2024-09-12 09:37:43.000000   12        3    NaN  11.527     NaN 0.186 9.933 0.000174 357.40040      0.0  44.318     9 0.000007 0.000002     0.0     0.0   37      9     32 0.0112 0.041  NaN   NaN 0.021 0.322 -0.119 -0.523 11.515  2024
+       NaN  NAV-PVT 380264000        NaN 2024-09-12 09:37:44.000000   12        3    NaN  11.280     NaN 0.186 9.973 0.000174 355.87028      0.0  44.359     9 0.000007 0.000002     0.0     0.0   37      9     32 0.0112 0.042  NaN   NaN 0.021 0.322 -0.041 -0.812 11.251  2024
+
+TOPLAM KAYIT: 2082
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Jamming+Spoofing\stationary\Low Power (_100mW)\Bands_L1\2.6.1\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc   hMSL  headAcc  headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD  velE   velN  year
+       NaN  NAV-PVT 374697800        NaN 2024-09-12 08:04:57.800000   12        3    NaN   0.008     NaN 0.154 11.119     0.18 58.67922      0.0  45.517     8 0.000007 0.000002     0.0     0.0    4      9     32 0.0101 0.060  NaN   NaN 1.001 0.293  0.012 0.006 -0.005  2024
+       NaN  NAV-PVT 374698800        NaN 2024-09-12 08:04:58.800000   12        3    NaN   0.010     NaN 0.154 11.110     0.18 58.67922      0.0  45.507     8 0.000007 0.000002     0.0     0.0    4      9     32 0.0101 0.050  NaN   NaN 1.001 0.293 -0.008 0.009 -0.006  2024
+       NaN  NAV-PVT 374699800        NaN 2024-09-12 08:04:59.800000   12        3    NaN   0.010     NaN 0.154 11.094     0.18 58.67922      0.0  45.491     8 0.000007 0.000002     0.0     0.0    4      9     32 0.0101 0.053  NaN   NaN 1.001 0.293  0.005 0.003 -0.010  2024
+
+TOPLAM KAYIT: 1604
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Jamming+Spoofing\stationary\Low Power (_100mW)\Bands_L1\2.6.3\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc  hMSL  headAcc  headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD   velE   velN  year
+       NaN  NAV-PVT 382467000        NaN 2024-09-12 10:14:27.000000   12        3    NaN   0.007     NaN   0.2 2.448     0.18  89.9334      0.0  37.017    10 0.000007 0.000002     0.0     0.0   14      9     31 0.0119 0.066  NaN   NaN 0.021 0.353  0.012 -0.006 -0.004  2024
+       NaN  NAV-PVT 382468000        NaN 2024-09-12 10:14:28.000000   12        3    NaN   0.006     NaN   0.2 2.418     0.18  89.9334      0.0  36.987    10 0.000007 0.000002     0.0     0.0   14      9     31 0.0119 0.065  NaN   NaN 0.021 0.353  0.011 -0.005 -0.004  2024
+       NaN  NAV-PVT 382469000        NaN 2024-09-12 10:14:29.000000   12        3    NaN   0.015     NaN   0.2 2.396     0.18  89.9334      0.0  36.965    10 0.000007 0.000002     0.0     0.0   14      9     31 0.0119 0.041  NaN   NaN 0.021 0.353 -0.003 -0.015 -0.002  2024
+
+TOPLAM KAYIT: 1699
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Spoofing\dynamic\Medium Power (_1W)\Bands_E1_E5_L1_L2_L5\2.2.3,2.3.3\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc  hMSL  headAcc   headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD   velE  velN  year
+       NaN  NAV-PVT 302395400        NaN 2024-09-11 11:59:55.400000   11        3    NaN   0.006     NaN 0.174 4.399 0.176847 158.14472      0.0  38.704    11 0.000007 0.000002     0.0     0.0   59      9     32 0.0102 0.070  NaN   NaN 0.021 0.311 -0.006 -0.005 0.003  2024
+       NaN  NAV-PVT 302396400        NaN 2024-09-11 11:59:56.400000   11        3    NaN   0.001     NaN 0.174 4.388 0.180000 158.14472      0.0  38.693    11 0.000007 0.000002     0.0     0.0   59      9     32 0.0102 0.066  NaN   NaN 0.021 0.311 -0.004  0.000 0.001  2024
+       NaN  NAV-PVT 302397400        NaN 2024-09-11 11:59:57.400000   11        3    NaN   0.003     NaN 0.174 4.387 0.180000 158.14472      0.0  38.692    11 0.000007 0.000002     0.0     0.0   59      9     32 0.0102 0.070  NaN   NaN 0.021 0.311 -0.006  0.002 0.001  2024
+
+TOPLAM KAYIT: 2223
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Spoofing\dynamic\Medium Power (_1W)\Bands_E1_E5_L1_L2_L5\2.3.13,2.3.15\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc    hMSL  headAcc  headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD   velE   velN  year
+       NaN  NAV-PVT 315227800        NaN 2024-09-11 15:33:47.800000   11        3    NaN   0.006     NaN 0.333 -52.932 0.152776  8.44909      0.0 -18.628    15 0.000007 0.000002     0.0     0.0   33      9     21 0.0124 0.038  NaN   NaN 0.029 0.619  0.000 -0.003 -0.005  2024
+       NaN  NAV-PVT 315229000        NaN 2024-09-11 15:33:49.000000   11        3    NaN   0.001     NaN 0.327 -52.897 0.156938  8.44909      0.0 -18.593    15 0.000007 0.000002     0.0     0.0   33      9     21 0.0124 0.043  NaN   NaN 0.029 0.606 -0.002  0.000  0.001  2024
+       NaN  NAV-PVT 315230400        NaN 2024-09-11 15:33:50.400000   11        3    NaN   0.003     NaN 0.322 -52.871 0.156146  8.44909      0.0 -18.567    15 0.000007 0.000002     0.0     0.0   33      9     20 0.0124 0.069  NaN   NaN 0.029 0.596  0.016  0.000 -0.003  2024
+
+TOPLAM KAYIT: 1652
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Spoofing\dynamic\Medium Power (_1W)\Bands_E1_E5_L1_L2_L5\2.3.2\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc  hMSL  headAcc   headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD  velE   velN  year
+       NaN  NAV-PVT 304802000        NaN 2024-09-11 12:40:02.000000   11        3    NaN   0.004     NaN 0.154 5.114     0.18 156.80586      0.0  39.419    12 0.000007 0.000002     0.0     0.0   39      9     32 0.0105 0.044  NaN   NaN 0.021 0.292 -0.003 0.000 -0.004  2024
+       NaN  NAV-PVT 304803000        NaN 2024-09-11 12:40:03.000000   11        3    NaN   0.004     NaN 0.154 5.117     0.18 156.80586      0.0  39.422    12 0.000007 0.000002     0.0     0.0   39      9     32 0.0105 0.050  NaN   NaN 0.021 0.292 -0.002 0.004  0.002  2024
+       NaN  NAV-PVT 304804000        NaN 2024-09-11 12:40:04.000000   11        3    NaN   0.001     NaN 0.154 5.122     0.18 156.80586      0.0  39.427    12 0.000007 0.000002     0.0     0.0   39      9     32 0.0105 0.045  NaN   NaN 0.021 0.292 -0.005 0.000  0.000  2024
+
+TOPLAM KAYIT: 976
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Spoofing\stationary\Medium Power (_1W)\Bands_E1_E5_L1_L2_L5\2.3.10,2.3.11\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc  hMSL  headAcc   headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD  velE   velN  year
+       NaN  NAV-PVT 309238800        NaN 2024-09-11 13:53:58.800000   11        3    NaN   0.003     NaN 0.194 9.630     0.18 125.29404      0.0  43.935    13 0.000007 0.000002     0.0     0.0   53      9     31 0.0103 0.045  NaN   NaN 0.022 0.303  0.006 0.000  0.003  2024
+       NaN  NAV-PVT 309239800        NaN 2024-09-11 13:53:59.800000   11        3    NaN   0.006     NaN 0.194 9.616     0.18 125.29404      0.0  43.921    13 0.000007 0.000002     0.0     0.0   53      9     32 0.0100 0.041  NaN   NaN 0.022 0.303 -0.004 0.005 -0.003  2024
+       NaN  NAV-PVT 309241000        NaN 2024-09-11 13:54:01.000000   11        3    NaN   0.005     NaN 0.195 9.606     0.18 125.29404      0.0  43.911    13 0.000007 0.000002     0.0     0.0   53      9     32 0.0100 0.042  NaN   NaN 0.022 0.306 -0.004 0.002 -0.005  2024
+
+TOPLAM KAYIT: 1885
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Spoofing\stationary\Medium Power (_1W)\Bands_E1_E5_L1_L2_L5\2.3.15,2.3.12\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc  hMSL  headAcc  headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD  velE   velN  year
+       NaN  NAV-PVT 312769200        NaN 2024-09-11 14:52:49.200000   11        3    NaN   0.004     NaN 0.167 5.938     0.18 20.31123      0.0  40.243    14 0.000007 0.000002     0.0     0.0   52      9     32 0.0113 0.067  NaN   NaN 0.021 0.357  0.008 0.003 -0.001  2024
+       NaN  NAV-PVT 312770200        NaN 2024-09-11 14:52:50.200000   11        3    NaN   0.000     NaN 0.167 5.930     0.18 20.31123      0.0  40.235    14 0.000007 0.000002     0.0     0.0   52      9     32 0.0113 0.044  NaN   NaN 0.021 0.357  0.000 0.000  0.000  2024
+       NaN  NAV-PVT 312771200        NaN 2024-09-11 14:52:51.200000   11        3    NaN   0.002     NaN 0.168 5.924     0.18 20.31123      0.0  40.229    14 0.000007 0.000002     0.0     0.0   52      9     32 0.0113 0.039  NaN   NaN 0.021 0.357 -0.002 0.000 -0.002  2024
+
+TOPLAM KAYIT: 1837
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Spoofing\stationary\Medium Power (_1W)\Bands_E1_E5_L1_L2_L5\2.3.5,2.3.8\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc  hMSL  headAcc   headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD   velE   velN  year
+       NaN  NAV-PVT 307439000        NaN 2024-09-11 13:23:59.000000   11        3    NaN   0.006     NaN 0.143 7.553     0.18 144.13136      0.0  41.858    13 0.000007 0.000002     0.0     0.0   23      9     31 0.0122 0.058  NaN   NaN 0.021   0.3  0.002  0.003 -0.005  2024
+       NaN  NAV-PVT 307440000        NaN 2024-09-11 13:24:00.000000   11        3    NaN   0.002     NaN 0.143 7.528     0.18 144.13136      0.0  41.833    13 0.000007 0.000002     0.0     0.0   23      9     31 0.0122 0.053  NaN   NaN 0.021   0.3  0.001  0.001 -0.002  2024
+       NaN  NAV-PVT 307441000        NaN 2024-09-11 13:24:01.000000   11        3    NaN   0.001     NaN 0.143 7.506     0.18 144.13136      0.0  41.811    13 0.000007 0.000002     0.0     0.0   23      9     31 0.0122 0.071  NaN   NaN 0.021   0.3 -0.006 -0.001  0.001  2024
+
+TOPLAM KAYIT: 1610
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Spoofing\stationary\Medium Power (_1W)\Bands_E1_L1\2.1.3,2.1.2,2.1.4\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc  hMSL  headAcc  headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc   velD   velE  velN  year
+       NaN  NAV-PVT 287923600        NaN 2024-09-11 07:58:43.600000   11        3    NaN   0.002     NaN 0.134 5.509     0.18   81.047      0.0  39.814     7 0.000007 0.000002     0.0     0.0   58      9     32 0.0101 0.066  NaN   NaN 0.022 0.277 -0.009 -0.002 0.001  2024
+       NaN  NAV-PVT 287924600        NaN 2024-09-11 07:58:44.600000   11        3    NaN   0.001     NaN 0.134 5.515     0.18   81.047      0.0  39.820     7 0.000007 0.000002     0.0     0.0   58      9     32 0.0101 0.045  NaN   NaN 0.022 0.277 -0.006  0.001 0.000  2024
+       NaN  NAV-PVT 287925600        NaN 2024-09-11 07:58:45.600000   11        3    NaN   0.006     NaN 0.134 5.524     0.18   81.047      0.0  39.829     7 0.000007 0.000002     0.0     0.0   58      9     32 0.0101 0.053  NaN   NaN 0.022 0.277 -0.004 -0.001 0.005  2024
+
+TOPLAM KAYIT: 3671
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
+
+DOSYA: data\raw\zenodo_v3\Spoofing\stationary\Medium Power (_1W)\Bands_L1_L2_L5\2.1.1\nav_pvt.csv
+SUTUNLAR (34):
+timestamp, identity, iTOW, satellite, real_time, day, fixType, flags, gSpeed, gnssId, hAcc, hMSL, headAcc, headMot, headVeh, height, hour, lat, lon, magAcc, magDec, min, month, numSV, pDOP, sAcc, sec, svId, tAcc, vAcc, velD, velE, velN, year
+
+ORNEK KAYITLAR:
+ timestamp identity      iTOW  satellite                  real_time  day  fixType  flags  gSpeed  gnssId  hAcc  hMSL  headAcc  headMot  headVeh  height  hour      lat      lon  magAcc  magDec  min  month  numSV   pDOP  sAcc  sec  svId  tAcc  vAcc  velD   velE   velN  year
+       NaN  NAV-PVT 284242600        NaN 2024-09-11 06:57:22.600000   11        3    NaN   0.005     NaN 0.133 6.315     0.18 10.48449      0.0  40.620     6 0.000007 0.000002     0.0     0.0   57      9     32 0.0095 0.062  NaN   NaN 0.021 0.214 0.009 -0.005 -0.002  2024
+       NaN  NAV-PVT 284243600        NaN 2024-09-11 06:57:23.600000   11        3    NaN   0.002     NaN 0.133 6.297     0.18 10.48449      0.0  40.602     6 0.000007 0.000002     0.0     0.0   57      9     32 0.0095 0.068  NaN   NaN 0.021 0.214 0.018 -0.002 -0.001  2024
+       NaN  NAV-PVT 284244600        NaN 2024-09-11 06:57:24.600000   11        3    NaN   0.003     NaN 0.133 6.284     0.18 10.48449      0.0  40.589     6 0.000007 0.000002     0.0     0.0   57      9     32 0.0095 0.042  NaN   NaN 0.021 0.214 0.004 -0.002  0.001  2024
+
+TOPLAM KAYIT: 2503
+ILGILI ADAY SUTUNLAR: timestamp, iTOW, satellite, real_time, gnssId, height, lat, lon
+----------------------------------------------------------------------------------------------------
