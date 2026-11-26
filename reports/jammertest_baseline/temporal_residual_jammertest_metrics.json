@@ -1,0 +1,37 @@
+{
+    "dataset": "Jammertest 2024 MON-RF",
+    "feature_group": "Group B",
+    "model": "TemporalResidual-Hybrid",
+    "window_size": 5,
+    "stride": 2,
+    "max_gap_seconds": 2.0,
+    "input_features": 42,
+    "scenario_count": 18,
+    "loso_folds": 18,
+    "oof_windows": 14227,
+    "accuracy": 0.8240669150207353,
+    "balanced_accuracy": 0.8568335096263905,
+    "macro_precision": 0.8289213013551251,
+    "macro_recall": 0.8568335096263905,
+    "macro_f1": 0.8403812798306755,
+    "weighted_f1": 0.8224966256043452,
+    "macro_roc_auc_ovr": 0.928388509708239,
+    "macro_average_precision": 0.8898476550144935,
+    "confusion_matrix": [
+        [
+            4502,
+            846,
+            73
+        ],
+        [
+            1199,
+            4825,
+            341
+        ],
+        [
+            9,
+            35,
+            2397
+        ]
+    ]
+}

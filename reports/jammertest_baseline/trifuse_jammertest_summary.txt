@@ -1,0 +1,52 @@
+JAMMERTEST TRIFUSE RESULTS
+============================================================
+
+Windows: 14227
+Scenarios: 18
+Features: 14
+Time steps: 5
+Outer LOSO folds: 18
+Inner folds: 3
+
+TRIFUSE NEURAL
+----------------------------------------
+accuracy: 0.782948
+balanced_accuracy: 0.826185
+macro_precision: 0.769288
+macro_recall: 0.826185
+macro_f1: 0.777457
+weighted_f1: 0.779785
+macro_roc_auc_ovr: 0.936589
+macro_average_precision: 0.901219
+
+                  precision    recall  f1-score   support
+
+         JAMMING       0.84      0.89      0.86      5421
+        SPOOFING       0.86      0.62      0.72      6365
+JAMMING+SPOOFING       0.61      0.97      0.75      2441
+
+        accuracy                           0.78     14227
+       macro avg       0.77      0.83      0.78     14227
+    weighted avg       0.81      0.78      0.78     14227
+
+
+TRIFUSE + XGBOOST
+----------------------------------------
+accuracy: 0.801574
+balanced_accuracy: 0.838747
+macro_precision: 0.802922
+macro_recall: 0.838747
+macro_f1: 0.814611
+weighted_f1: 0.798200
+macro_roc_auc_ovr: 0.949882
+macro_average_precision: 0.928243
+
+                  precision    recall  f1-score   support
+
+         JAMMING       0.77      0.86      0.81      5421
+        SPOOFING       0.84      0.69      0.76      6365
+JAMMING+SPOOFING       0.80      0.97      0.87      2441
+
+        accuracy                           0.80     14227
+       macro avg       0.80      0.84      0.81     14227
+    weighted avg       0.81      0.80      0.80     14227

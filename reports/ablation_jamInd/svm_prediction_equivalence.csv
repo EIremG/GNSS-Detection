@@ -1,0 +1,3 @@
+﻿comparison,group_A_records,group_B_records,matched_records,only_in_one_group,identical_predictions,different_predictions,all_predictions_identical
+jamInd dahil,28613,28613,28613,0,28613,0,True
+jamInd hariç,28613,28613,28613,0,28613,0,True

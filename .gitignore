@@ -35,3 +35,16 @@ logs/
 # İşletim sistemi
 .DS_Store
 Thumbs.db
+
+# Jammertest gecici ve yedek dosyalari
+*.bak
+*.before_jammertest.bak
+src/jammertest/original_models/
+
+# LOSO deney duzeni manifesti
+!reports/loso_fold_membership.csv
+
+# Jammertest ablation ozet raporlari
+!reports/ablation_jamInd/ablation_comparison.csv
+!reports/ablation_jamInd/ablation_overall_metrics.csv
+!reports/ablation_jamInd/svm_prediction_equivalence.csv

@@ -1,0 +1,62 @@
+{
+    "experiment": "Jammertest 2024 three-class attack classification",
+    "validation": "Leave-One-Scenario-Out",
+    "fold_count": 18,
+    "record_count": 28613,
+    "class_names": [
+        "JAMMING",
+        "JAMMING+SPOOFING",
+        "SPOOFING"
+    ],
+    "feature_groups": {
+        "Group_A": [
+            "agcCnt_01",
+            "agcCnt_02",
+            "antPower_01",
+            "antPower_02",
+            "jamInd_01",
+            "jamInd_02",
+            "jammingState_01",
+            "jammingState_02",
+            "magI_01",
+            "magI_02",
+            "magQ_01",
+            "magQ_02",
+            "noisePerMS_01",
+            "noisePerMS_02",
+            "ofsI_01",
+            "ofsI_02",
+            "ofsQ_01",
+            "ofsQ_02"
+        ],
+        "Group_B": [
+            "agcCnt_01",
+            "agcCnt_02",
+            "jamInd_01",
+            "jamInd_02",
+            "magI_01",
+            "magI_02",
+            "magQ_01",
+            "magQ_02",
+            "noisePerMS_01",
+            "noisePerMS_02",
+            "ofsI_01",
+            "ofsI_02",
+            "ofsQ_01",
+            "ofsQ_02"
+        ]
+    },
+    "models": [
+        "RandomForest",
+        "SVM",
+        "XGBoost"
+    ],
+    "random_state": 42,
+    "hyperparameter_tuning": false,
+    "metrics": [
+        "accuracy",
+        "balanced_accuracy",
+        "macro_f1",
+        "weighted_f1"
+    ]
+}

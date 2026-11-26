@@ -1,0 +1,38 @@
+{
+    "Group_A_All_Original_Features": [
+        "agcCnt_01",
+        "agcCnt_02",
+        "antPower_01",
+        "antPower_02",
+        "jamInd_01",
+        "jamInd_02",
+        "jammingState_01",
+        "jammingState_02",
+        "magI_01",
+        "magI_02",
+        "magQ_01",
+        "magQ_02",
+        "noisePerMS_01",
+        "noisePerMS_02",
+        "ofsI_01",
+        "ofsI_02",
+        "ofsQ_01",
+        "ofsQ_02"
+    ],
+    "Group_B_Nonconstant_Features": [
+        "agcCnt_01",
+        "agcCnt_02",
+        "jamInd_01",
+        "jamInd_02",
+        "magI_01",
+        "magI_02",
+        "magQ_01",
+        "magQ_02",
+        "noisePerMS_01",
+        "noisePerMS_02",
+        "ofsI_01",
+        "ofsI_02",
+        "ofsQ_01",
+        "ofsQ_02"
+    ]
+}
