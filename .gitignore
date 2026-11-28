@@ -48,3 +48,14 @@ src/jammertest/original_models/
 !reports/ablation_jamInd/ablation_comparison.csv
 !reports/ablation_jamInd/ablation_overall_metrics.csv
 !reports/ablation_jamInd/svm_prediction_equivalence.csv
+
+# TriFuse V2 - explicitly tracked files
+!Jammertest_2024/src/jammertest/trifuse/v2/data/
+!Jammertest_2024/src/jammertest/trifuse/v2/data/*.npz
+!Jammertest_2024/src/jammertest/trifuse/v2/results/
+!Jammertest_2024/src/jammertest/trifuse/v2/results/trifuse_v2_aggregate_metrics.csv
+!Jammertest_2024/src/jammertest/trifuse/v2/results/trifuse_v2_alignment_report.json
+!Jammertest_2024/src/jammertest/trifuse/v2/results/trifuse_v2_summary.txt
+
+# TriFuse V2 - exclude per-fold XGBoost model files
+Jammertest_2024/src/jammertest/trifuse/v2/results/trifuse_v2_xgboost_fold_*.json

@@ -1,0 +1,53 @@
+TRIFUSE V2 JAMMERTEST RESULTS
+============================================================
+
+Windows: 14227
+Scenarios: 18
+RF features: 14
+NAV features: 13
+Time steps: 5
+Outer LOSO folds: 18
+Inner folds: 3
+
+TRIFUSE V2 NEURAL
+----------------------------------------
+accuracy: 0.774865
+balanced_accuracy: 0.820356
+macro_precision: 0.763077
+macro_recall: 0.820356
+macro_f1: 0.771675
+weighted_f1: 0.771227
+macro_roc_auc_ovr: 0.900352
+macro_average_precision: 0.790218
+
+                  precision    recall  f1-score   support
+
+         JAMMING       0.81      0.87      0.84      5421
+        SPOOFING       0.86      0.62      0.72      6365
+JAMMING+SPOOFING       0.62      0.97      0.76      2441
+
+        accuracy                           0.77     14227
+       macro avg       0.76      0.82      0.77     14227
+    weighted avg       0.80      0.77      0.77     14227
+
+
+TRIFUSE V2 + XGBOOST
+----------------------------------------
+accuracy: 0.762002
+balanced_accuracy: 0.787257
+macro_precision: 0.744937
+macro_recall: 0.787257
+macro_f1: 0.754889
+weighted_f1: 0.758018
+macro_roc_auc_ovr: 0.861120
+macro_average_precision: 0.695494
+
+                  precision    recall  f1-score   support
+
+         JAMMING       0.80      0.89      0.84      5421
+        SPOOFING       0.81      0.62      0.70      6365
+JAMMING+SPOOFING       0.63      0.85      0.72      2441
+
+        accuracy                           0.76     14227
+       macro avg       0.74      0.79      0.75     14227
+    weighted avg       0.77      0.76      0.76     14227
