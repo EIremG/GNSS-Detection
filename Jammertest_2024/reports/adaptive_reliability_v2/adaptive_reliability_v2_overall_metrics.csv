@@ -1,0 +1,2 @@
+﻿model,dataset,records,scenarios,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,macro_roc_auc_ovr,macro_average_precision
+AdaptiveReliability-V2-ClassWise,Jammertest_Group_B,28613,18,0.7929262922447838,0.833791468032682,0.7823684456550591,0.833791468032682,0.7967462118332378,0.7895294627126441,0.9493535425392235,0.9195307000947751

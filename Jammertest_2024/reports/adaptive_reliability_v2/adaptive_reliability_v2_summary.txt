@@ -1,0 +1,30 @@
+ADAPTIVE RELIABILITY V2 - CLASS-WISE FUSION
+
+model: AdaptiveReliability-V2-ClassWise
+dataset: Jammertest_Group_B
+records: 28613
+scenarios: 18
+accuracy: 0.7929262922447838
+balanced_accuracy: 0.833791468032682
+macro_precision: 0.7823684456550591
+macro_recall: 0.833791468032682
+macro_f1: 0.7967462118332378
+weighted_f1: 0.7895294627126441
+macro_roc_auc_ovr: 0.9493535425392235
+macro_average_precision: 0.9195307000947751
+
+CLASSIFICATION REPORT
+                  precision    recall  f1-score   support
+
+         JAMMING       0.80      0.86      0.83     10864
+        SPOOFING       0.85      0.67      0.75     12855
+JAMMING+SPOOFING       0.70      0.97      0.81      4894
+
+        accuracy                           0.79     28613
+       macro avg       0.78      0.83      0.80     28613
+    weighted avg       0.80      0.79      0.79     28613
+
+CONFUSION MATRIX
+[[9328 1459   77]
+ [2297 8591 1967]
+ [  27   98 4769]]

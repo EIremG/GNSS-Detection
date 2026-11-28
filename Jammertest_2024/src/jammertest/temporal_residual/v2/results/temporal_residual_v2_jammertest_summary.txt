@@ -1,0 +1,40 @@
+
+TEMPORAL RESIDUAL-HYBRID V2 + LIGHTGBM
+JAMMERTEST 2024 - GROUP B
+==================================================
+
+Accuracy: 0.793983
+Balanced Accuracy: 0.834724
+Macro Precision: 0.796980
+Macro Recall: 0.834724
+Macro F1: 0.811794
+Weighted F1: 0.791164
+Macro ROC-AUC OVR: 0.938585
+Macro Average Precision: 0.899751
+
+OOF window count: 14227
+LOSO folds: 18
+Input features: 42
+Window size: 5
+Stride: 2
+Maximum time gap: 2.0 seconds
+
+CONFUSION MATRIX
+[[4360 1061    0]
+ [1288 4520  557]
+ [   8   17 2416]]
+
+CLASSIFICATION REPORT
+                  precision    recall  f1-score   support
+
+         JAMMING       0.77      0.80      0.79      5421
+        SPOOFING       0.81      0.71      0.76      6365
+JAMMING+SPOOFING       0.81      0.99      0.89      2441
+
+        accuracy                           0.79     14227
+       macro avg       0.80      0.83      0.81     14227
+    weighted avg       0.79      0.79      0.79     14227
+
+
+==================================================
+TRAINING COMPLETED
