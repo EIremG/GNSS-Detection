@@ -1,10 +1,10 @@
-﻿
+
 from pathlib import Path
 import numpy as np
 import pandas as pd
 import json
 
-ROOT = Path(__file__).resolve().parents[5]
+ROOT = Path(__file__).resolve().parents[4]
 RAW_ROOT = ROOT / "data" / "raw" / "zenodo_v3"
 INPUT_PATH = ROOT / "data" / "processed" / "model_ready" / "group_B_14_features.csv"
 

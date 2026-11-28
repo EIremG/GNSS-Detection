@@ -1,4 +1,4 @@
-﻿from pathlib import Path
+from pathlib import Path
 import json
 import random
 
@@ -42,7 +42,7 @@ from src.jammertest.temporal_residual.v2.lightgbm_head import (
 # --------------------------------------------------
 
 BASE_DIR = Path(__file__).resolve().parent
-common_data_loader.GROUP_B_FILE = BASE_DIR.parents[4] / "data" / "processed" / "model_ready" / "group_B_14_features.csv"
+common_data_loader.GROUP_B_FILE = BASE_DIR.parents[3] / "data" / "processed" / "model_ready" / "group_B_14_features.csv"
 
 RESULTS_DIR = BASE_DIR / "results"
 RESULTS_DIR.mkdir(parents=True, exist_ok=True)
