@@ -1,22 +1,24 @@
 # GNSS-Detection
 
-**Machine Learning-Based GNSS Spoofing and Jamming Detection**
+**Machine Learning-Based GNSS Spoofing and Jamming Classification**
 
 ## Project Overview
 
-This research project investigates machine learning and hybrid deep learning approaches for detecting and classifying GNSS interference and spoofing attacks.
+GNSS-Detection is a research project investigating classical machine learning and hybrid deep learning approaches for the classification of GNSS interference and signal manipulation scenarios.
 
-The project focuses on robust feature engineering, scenario-independent evaluation, temporal modeling, and comparative analysis of different detection architectures across two GNSS datasets.
+The project focuses on receiver measurement analysis, feature engineering, temporal modeling, scenario-independent evaluation, and comparative assessment of different machine learning architectures across two GNSS datasets.
+
+Two separate experimental tracks are maintained to preserve the distinction between the datasets, their evaluation protocols, and their model implementations.
 
 ## Research Objectives
 
 - Analyze GNSS measurement and receiver data.
 - Develop reproducible preprocessing and feature engineering pipelines.
-- Detect and classify jamming, spoofing, and combined attacks.
-- Evaluate generalization across different scenarios.
+- Classify GNSS jamming, spoofing, and combined attack scenarios.
+- Evaluate model performance across independent experimental scenarios.
 - Compare classical machine learning and hybrid deep learning architectures.
-- Investigate individual feature contributions through ablation studies.
-- Explore the applicability of GNSS interference detection methods to UAV-related systems.
+- Investigate feature contributions through ablation studies.
+- Explore the applicability of GNSS interference classification methods to UAV-related systems.
 
 ## Datasets
 
@@ -27,14 +29,16 @@ The project focuses on robust feature engineering, scenario-independent evaluati
 **DOI:** 10.17632/nxk9r22wd6.3  
 **License:** CC BY 4.0
 
-**Dataset Link:**  
+**Dataset:**  
 https://data.mendeley.com/datasets/nxk9r22wd6/3
 
-This dataset is used for GNSS interference and spoofing detection experiments.
+This dataset is used for GNSS interference and spoofing classification experiments.
 
-It provides the data foundation for dataset inspection, measurement analysis, feature engineering, and machine learning experiments.
+It provides the data foundation for measurement analysis, feature engineering, preprocessing, and machine learning experiments.
 
-The original model implementations and experiments developed for this dataset are maintained separately under `GNSS_Dataset_Part_III/hybrid_models/`.
+The original model implementations and experiments developed for this dataset are maintained under:
+
+`GNSS_Dataset_Part_III/hybrid_models/`
 
 ### 2. Jammertest 2024
 
@@ -44,32 +48,38 @@ The original model implementations and experiments developed for this dataset ar
 **Version:** 3  
 **DOI:** 10.5281/zenodo.15911589
 
-**Dataset Link:**  
+**Dataset:**  
 https://zenodo.org/records/15911589
 
 This dataset contains GNSS measurements collected during the Jammertest 2024 experimental campaign.
 
-It includes GNSS receiver and signal monitoring data covering interference and manipulation scenarios, including jamming, spoofing, and meaconing.
+It includes receiver and signal monitoring data from experimental interference and manipulation scenarios, including jamming, spoofing, and meaconing.
 
 The dataset contains 18 experimental scenarios.
 
-The current research experiments focus on three classification classes:
+The current research experiments use three classification classes:
 
-- JAMMING
-- SPOOFING
-- JAMMING+SPOOFING
+- `JAMMING`
+- `SPOOFING`
+- `JAMMING+SPOOFING`
 
-The subsequently developed and adapted Jammertest model implementations are maintained in `Jammertest_2024/src/jammertest/`.
+The Jammertest model implementations are maintained separately under:
+
+`Jammertest_2024/src/jammertest/`
 
 ### Dataset Usage and Availability
 
-Raw datasets, large intermediate files, and other bulky research artifacts are not stored in this repository.
+Raw datasets, large intermediate files, trained model weights, and other bulky research artifacts are not stored in this repository.
 
-Please refer to the original dataset sources above for access and licensing information.
+Please refer to the original dataset sources for data access and licensing information.
+
+**Important:** The datasets and experimental subsets used in the current research do not provide a verified normal/no-attack class. Therefore, the experiments focus on distinguishing attack types rather than detecting the presence or absence of an attack.
 
 ## Feature Engineering
 
-Two feature groups are investigated in the Jammertest experiments:
+Feature engineering and feature analysis are conducted separately for the two dataset research tracks.
+
+For the Jammertest experiments, two feature groups are investigated:
 
 - **Group A:** 18 original MON-RF features.
 - **Group B:** 14 non-constant MON-RF features.
@@ -84,7 +94,7 @@ Additional analyses include:
 
 ## Machine Learning and Hybrid Models
 
-The research investigates the following models and architectures:
+The project investigates the following classical machine learning models and hybrid architectures:
 
 - Random Forest
 - Support Vector Machine (SVM)
@@ -93,24 +103,35 @@ The research investigates the following models and architectures:
 - TriFuse CNN-GRU
 - TemporalResidual-Hybrid
 
-The repository maintains separate implementations for the two dataset research tracks:
+The repository maintains separate implementations for the two research tracks:
 
-- **GNSS Dataset Part III:** Original model implementations and experiments in `GNSS_Dataset_Part_III/hybrid_models/`.
-- **Jammertest 2024:** Subsequently developed and adapted implementations in `Jammertest_2024/src/jammertest/`.
+- **GNSS Dataset Part III:** Original model implementations and experiments under `GNSS_Dataset_Part_III/hybrid_models/`.
+- **Jammertest 2024:** Subsequently developed and adapted implementations under `Jammertest_2024/src/jammertest/`.
 
-These implementations belong to different experimental stages and datasets. They should not be treated as interchangeable versions.
+These implementations belong to different experimental stages and datasets. They should not be considered interchangeable model versions.
 
 ## Validation Strategy
 
-Scenario-independent evaluation is performed using **Leave-One-Scenario-Out (LOSO)** validation.
+The evaluation protocols are designed according to the structure of each dataset.
 
-For Jammertest:
+### GNSS Dataset Part III
 
+- Four-fold group-based cross-validation.
+- Group-aware splitting to reduce leakage between related records.
+- Out-of-fold predictions for model evaluation.
+
+### Jammertest 2024
+
+- Leave-One-Scenario-Out (LOSO) cross-validation.
 - 18 scenario-based folds.
-- One scenario held out for testing in each fold.
+- One experimental scenario held out for testing in each fold.
 - Pooled out-of-fold predictions used for primary evaluation.
 
+These protocols are dataset-specific and are not directly interchangeable.
+
 ## Evaluation Metrics
+
+Model performance is evaluated using the following metrics, where applicable:
 
 - Accuracy
 - Balanced Accuracy
@@ -123,9 +144,7 @@ For Jammertest:
 
 ## Jammertest Baseline Results
 
-The following results are from the current Jammertest experiments.
-
-Results are not directly comparable across models when their prediction units differ.
+The following results correspond to the current Jammertest experiments.
 
 | Model | Prediction Unit | Accuracy | Balanced Accuracy | Macro F1 |
 |---|---|---:|---:|---:|
@@ -135,13 +154,15 @@ Results are not directly comparable across models when their prediction units di
 
 TriFuse and TemporalResidual use the same 14,227 temporal windows.
 
-AdaptiveReliability-Fusion uses record-level predictions and should be interpreted separately.
+AdaptiveReliability-Fusion produces record-level predictions and is therefore evaluated at a different prediction unit.
 
-These results serve as baseline references for subsequent optimization experiments.
+Consequently, the reported metrics should not be interpreted as a direct ranking of all three architectures.
+
+These results serve as baseline references for subsequent optimization and comparative experiments.
 
 ## Repository Structure
 
-The repository keeps the two dataset research tracks in separate directories to maintain a clear distinction between their datasets, model implementations, and experimental workflows.
+The repository separates the two dataset research tracks to maintain a clear distinction between their datasets, implementations, and experimental workflows.
 
 ```text
 GNSS-Detection/
@@ -178,7 +199,7 @@ GNSS-Detection/
 
 **GNSS_Dataset_Part_III/**
 
-Contains the inspection and audit scripts for GNSS Dataset Part III, together with the original model implementations developed for this dataset.
+Contains dataset inspection and audit scripts, together with the original model implementations developed for GNSS Dataset Part III.
 
 **GNSS_Dataset_Part_III/hybrid_models/**
 
@@ -215,25 +236,30 @@ Python dependencies are listed in `requirements.txt`.
 
 Raw datasets, trained model weights, large prediction files, and intermediate checkpoints are excluded from version control.
 
-Experiments should be conducted using the original datasets and documented preprocessing and validation procedures.
+Experiments should be conducted using the original datasets and the corresponding preprocessing and validation procedures.
+
+The repository provides the research implementations and supporting experiment code. Reproducing the reported results may also require access to the original datasets and the relevant experimental configurations.
 
 ## Project Status
 
 - Dataset inspection and preprocessing pipelines developed.
-- GNSS Dataset Part III original model implementations organized separately.
+- GNSS Dataset Part III model implementations organized separately.
 - Jammertest feature analysis and LOSO baseline experiments completed.
 - Three hybrid model architectures evaluated on Jammertest.
 - Feature ablation experiments conducted.
-- Repository structure organized into separate dataset research tracks.
+- Dataset-specific validation workflows established.
+- Repository structure organized into separate research tracks.
 - Further model optimization and cross-dataset evaluation are ongoing.
 
-## Research Scope
+## Research Scope and Limitations
 
-Jammertest is an external GNSS receiver experimentation benchmark.
+Jammertest is an external GNSS receiver experimentation benchmark. Its results should not be interpreted as direct UAV field-performance measurements.
 
-Its results should not be interpreted as direct UAV field-performance measurements.
+The current experiments focus on attack-type classification because the evaluated datasets do not provide a verified normal/no-attack class.
 
-The broader research direction includes evaluating GNSS spoofing and jamming detection methods for UAV-related applications.
+Furthermore, cross-dataset generalization has not yet been established. Performance obtained on one dataset should not be assumed to transfer directly to another dataset or to operational UAV environments.
+
+The broader research direction includes evaluating GNSS spoofing and jamming classification methods for UAV-related applications.
 
 ## Dataset References
 
